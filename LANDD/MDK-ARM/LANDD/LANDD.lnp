@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"landd\startup_stm32f103xb.o"
+"landd\main.o"
+"landd\stm32f1xx_it.o"
+"landd\stm32f1xx_hal_msp.o"
+"landd\stm32f1xx_hal_gpio_ex.o"
+"landd\stm32f1xx_hal_tim.o"
+"landd\stm32f1xx_hal_tim_ex.o"
+"landd\stm32f1xx_hal.o"
+"landd\stm32f1xx_hal_rcc.o"
+"landd\stm32f1xx_hal_rcc_ex.o"
+"landd\stm32f1xx_hal_gpio.o"
+"landd\stm32f1xx_hal_dma.o"
+"landd\stm32f1xx_hal_cortex.o"
+"landd\stm32f1xx_hal_pwr.o"
+"landd\stm32f1xx_hal_flash.o"
+"landd\stm32f1xx_hal_flash_ex.o"
+"landd\stm32f1xx_hal_exti.o"
+"landd\system_stm32f1xx.o"
+--strict --scatter "LANDD\LANDD.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "LANDD.map" -o LANDD\LANDD.axf
